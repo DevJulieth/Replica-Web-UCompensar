@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Programa de Ingeniería de Software - UCompensar"
+    />
+    <meta
+      name="keywords"
+      content="Ingeniería de Software, UCompensar, desarrollo, programación"
+    />
+    <meta name="author" content="Eliana Ochoa" />
+    <title>UCompensar</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="top-bar">
+        <ul class="top-links">
+          <li><a href="#">Graduados</a></li>
+          <li><a href="#">Estudiantes</a></li>
+          <li><a href="#">Estado de Admisión</a></li>
+          <li><a href="#">Reingresos</a></li>
+          <li><a href="#">Pago en Línea</a></li>
+          <li><a href="#">Aplicativos</a></li>
+          <li><a href="#">Emisora</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#" class="btn-orange">Trabaja con nosotros</a></li>
+        </ul>
+      </div>
+      <div class="main-header container">
+        <div class="logo-area">
+          <img src="assets/main-logo.svg" alt="Logo UCompensar" />
+        </div>
+        <button id="menu-toggle" aria-label="Abrir menú">☰</button>
+        <nav class="nav" id="nav">
+          <ul class="nav-links">
+            <li><a href="#">La institución</a></li>
+            <li><a href="#">Estudia con Nosotros</a></li>
+            <li><a href="#">Facultades</a></li>
+            <li><a href="#">Programas</a></li>
+            <li><a href="#">Campus Av 68</a></li>
+            <li><a href="#">SENA</a></li>
+            <li><a href="#">Zona Financiera</a></li>
+
+            <hr class="mobile-separator" />
+            <li class="mobile-only"><a href="#">Graduados</a></li>
+            <li class="mobile-only"><a href="#">Estudiantes</a></li>
+            <li class="mobile-only"><a href="#">Estado de Admisión</a></li>
+            <li class="mobile-only"><a href="#">Reingresos</a></li>
+            <li class="mobile-only"><a href="#">Pago en Línea</a></li>
+            <li class="mobile-only"><a href="#">Aplicativos</a></li>
+            <li class="mobile-only"><a href="#">Emisora</a></li>
+            <li class="mobile-only"><a href="#">Blog</a></li>
+            <li class="mobile-only">
+              <a href="#" class="btn-orange">Trabaja con nosotros</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <section class="hero">
+      <div class="carrusel">
+        <div class="slide active">
+          <div class="slide-content">
+            <div class="text">
+              <h1>¡Descarga tus certificados, ahora es más rápido y fácil!</h1>
+              <p>
+                A partir de ahora, los estudiantes de <strong>Bogotá</strong> y
+                <strong>virtual</strong> podrán acceder a sus certificados de
+                manera automática, directamente desde el sistema.
+              </p>
+              <button type="submit" class="btn-orange-large">
+                Conoce el instructivo aquí
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="slide-content">
+            <div class="text">
+              <h1>¡Estudia con nosotros!</h1>
+              <p>
+                Programas diseñados para formar profesionales en tecnología,
+                ingeniería y gestión.
+              </p>
+              <button type="submit" class="btn-orange-large">
+                Explora los programas
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="indicators">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+    </section>
+    <section class="formulario container">
+      <h2>¡Comienza ahora mismo!</h2>
+      <p>
+        Déjanos tus datos y te enviaremos más información sobre el programa que
+        te interesa.
+      </p>
+      <form id="contact-form">
+        <div class="form-row-2">
+          <div class="form-group">
+            <input type="text" id="nombre" placeholder="Nombre" required />
+          </div>
+          <div class="form-group">
+            <input
+              type="text"
+              id="apellidos"
+              placeholder="Apellidos"
+              required
+            />
+          </div>
+        </div>
+        <div class="form-row-3">
+          <div class="form-group">
+            <input
+              type="text"
+              id="documento"
+              placeholder="Documento de identidad"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <input type="email" id="correo" placeholder="Correo" required />
+          </div>
+          <div class="form-group">
+            <input type="tel" id="celular" placeholder="Celular" required />
+          </div>
+          <div class="form-group">
+            <select id="sede" required>
+              <option value="">--Seleccione la sede</option>
+              <option value="bogota">Bogotá</option>
+              <option value="virtual">Virtual</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <select id="oferta" required>
+              <option value="">--Seleccione oferta de interés</option>
+              <option value="posgrado">Posgrado</option>
+              <option value="pregrado">Pregrado</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <select id="inicio" required>
+              <option value="">¿Cuándo planeas iniciar tus estudios?</option>
+              <option value="inmediatamente">Inmediatamente</option>
+              <option value="dentro de un año">Dentro de un año</option>
+              <option value="no estoy seguro">Aún no estoy seguro</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <select id="programa" required>
+            <option value="">--Seleccione el programa</option>
+            <option value="software">Ingeniería de Software</option>
+            <option value="sistemas">Tecnología en Sistemas</option>
+            <option value="datos">Ciencia de Datos</option>
+          </select>
+        </div>
+        <div class="form-checkbox">
+          <input type="checkbox" id="terminos" required />
+          <label for="terminos"
+            >Acepto la
+            <a href="#">Política de Protección de Datos Personales</a></label
+          >
+        </div>
+        <button type="submit" class="btn-orange-large">Enviar</button>
+      </form>
+    </section>
+    <div class="linea-container">
+      <span class="linea"></span>
+    </div>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Conoce las razones por las que debes estudiar con nosotros</h1>
+        <p>
+          En UCompensar somos pioneros en innovación educativa y a través del
+          modelo Universidad – Empresa, nuestros estudiantes tienen la
+          posibilidad de obtener titulaciones como Técnico, Tecnólogo y
+          Profesional.
+        </p>
+      </div>
+      <div class="dudas-image">
+        <img
+          src="https://ucompensar.edu.co/wp-content/uploads/2025/02/perfil-universidad.webp"
+          alt="Estudiante"
+        />
+      </div>
+    </section>
+    <div class="linea-container">
+      <span class="linea"></span>
+    </div>
+    <section class="stats-section">
+      <div class="stats-tabs">
+        <button class="stat-tab active" data-tab="estudiantes">
+          <span class="stat-number">+10.000 Estudiantes</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <button class="stat-tab" data-tab="graduados">
+          <span class="stat-number">20.000 Graduados</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <button class="stat-tab" data-tab="convenios">
+          <span class="stat-number">+1.000 Convenios</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <button class="stat-tab" data-tab="becas">
+          <span class="stat-number">Becas y Descuentos</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <button class="stat-tab" data-tab="facultades">
+          <span class="stat-number">3 Facultades</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+      </div>
+      <div class="stats-content">
+        <div class="stat-content active" id="estudiantes">
+          <div class="stat-info">
+            <h2>+10.000 Estudiantes</h2>
+            <p>
+              Contamos con una amplia oferta académica compuesta por programas
+              presenciales para estudiantes de las sedes Bogotá y Villavicencio.
+              Asimismo, Nuestra fortaleza en el entorno digital nos permite
+              llevar una educación integral a jóvenes de todo el país
+            </p>
+          </div>
+          <div class="stat-image">
+            <img
+              src="https://ucompensar.edu.co/wp-content/uploads/2025/02/estudiantes.webp"
+              alt="Estudiantes UCompensar"
+            />
+          </div>
+        </div>
+        <div class="stat-content" id="graduados">
+          <div class="stat-info">
+            <h2>20.000 Graduados</h2>
+            <p>
+              Contamos con una cifra del 86% de empleabilidad para nuestros
+              egresados. Sabemos que las empresas buscan personas que siempre
+              estén a la vanguardia, que sean efectivos y eficientes. De cada 10
+              estudiantes 8 consiguen empleo con mayor facilidad.
+            </p>
+          </div>
+          <div class="stat-image">
+            <img
+              src="https://ucompensar.edu.co/wp-content/uploads/2024/04/graduados.png"
+              alt="Graduados UCompensar"
+            />
+          </div>
+        </div>
+        <div class="stat-content" id="convenios">
+          <div class="stat-info">
+            <h2>+1.000 Convenios</h2>
+            <p>
+              Nuestro modelo Universidad – Empresa facilita a los estudiantes
+              desarrollar los conocimientos adecuados, para satisfacer las
+              necesidades del sector productivo. Actualmente, mantenemos
+              convenios con importantes organizaciones de sectores como:
+              servicio, industrial, privado, público, así como pequeñas,
+              medianas y grandes empresas.
+            </p>
+          </div>
+          <div class="stat-image">
+            <img
+              src="https://ucompensar.edu.co/wp-content/uploads/2024/04/convenios.png"
+              alt="Convenios UCompensar"
+            />
+          </div>
+        </div>
+        <div class="stat-content" id="becas">
+          <div class="stat-info">
+            <h2>Becas y Descuentos</h2>
+            <p>
+              Nuestra articulación con la Caja de Compensación Compensar hace
+              posible extender beneficios a miles de jóvenes por medio de becas
+              y descuentos especiales como: Beca Fundadores, que cubre el 100%
+              de la matrícula; Beca por Excelencia Académica del 50%, Beca
+              Compensar del 75% y estudiantes afiliados a Compensar del 10% de
+              descuento.
+            </p>
+          </div>
+          <div class="stat-image">
+            <img
+              src="https://ucompensar.edu.co/wp-content/uploads/2024/04/Becas.png"
+              alt="Becas UCompensar"
+            />
+          </div>
+        </div>
+        <div class="stat-content" id="facultades">
+          <div class="stat-info">
+            <h2>3 Facultades</h2>
+            <p>¡Haz parte de nuestra Educación Para Avanzar!​​</p>
+            <p>
+              Estudia un programa con amplias oportunidades laborales en
+              nuestras facultades de: Ingeniería, Escuela de Negocios y Ciencias
+              Sociales y de la Educación.
+            </p>
+            <a href="#" class="btn-conoce">Conoce nuestras facultades aquí</a>
+          </div>
+          <div class="stat-image">
+            <img
+              src="https://ucompensar.edu.co/wp-content/uploads/2024/04/Facultades.png"
+              alt="Facultades UCompensar"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="dudas-section">
+      <div class="dudas-container">
+        <div class="dudas-content">
+          <h2>¿Tienes dudas?</h2>
+          <p>No te preocupes, estamos aquí para ti.</p>
+          <ul class="dudas-list">
+            <li><a href="#">¿Cuándo son las fechas de inscripciones?</a></li>
+            <li><a href="#">¿Cómo accedo a la beca?</a></li>
+            <li><a href="#">¿Qué opciones de financiación existen?</a></li>
+            <li><a href="#">¿Dónde verifico mi estado de admisión?</a></li>
+          </ul>
+        </div>
+        <div class="dudas-image">
+          <img
+            src="https://ucompensar.edu.co/wp-content/uploads/2025/02/2024-2-contacto-2.webp"
+            alt="Estudiante"
+          />
+        </div>
+      </div>
+      <div class="dudas-buttons">
+        <button class="btn-dudas btn-financiacion">Financiación</button>
+        <button class="btn-dudas btn-admisiones">Admisiones</button>
+      </div>
+    </section>
+    <a
+      href="https://www.whatsapp.com/"
+      class="whatsapp-float"
+      target="_blank"
+      aria-label="WhatsApp"
+    >
+      <i class="fab fa-whatsapp"></i>
+    </a>
+    <button class="chat-float" aria-label="Chat">
+      <i class="fas fa-comment"></i>
+      <span class="notification-badge">1</span>
+    </button>
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-main">
+          <div class="footer-logo">
+            <img
+              src="https://ucompensar.edu.co/wp-content/uploads/2021/09/Logo-Fundacion-Universitaria-compensar.svg"
+              alt="Logo UCompensar"
+            />
+            <p class="footer-text">
+              Fundación Universitaria Compensar P.J. Resolución 23535 del 23
+              diciembre 1981 | 12455 del 9 de julio 2020. - VIGILADA
+              MINEDUCACIÓN
+            </p>
+            <p class="footer-text">
+              Para requerimientos de <a href="#">autoevaluación</a>, quejas o
+              <a href="#">notificaciones judiciales</a> por favor dirigirse al
+              correo:
+            </p>
+            <a href="mailto:contacto@ucompensar.edu.co" class="footer-email"
+              >contacto@ucompensar.edu.co</a
+            >
+          </div>
+          <div class="footer-locations">
+            <div class="location-box">
+              <h3>Bogotá</h3>
+              <p>Sede principal</p>
+              <p>Avenida (Calle) 32 No. 17 - 30</p>
+              <p>Teléfono: 601 338 56 66</p>
+            </div>
+            <div class="location-box">
+              <h3>Campus Av 68</h3>
+              <p>Av Carrera 68</p>
+              <p>No. 49B - 47</p>
+            </div>
+            <div class="location-box">
+              <h3>Villavicencio</h3>
+              <p>Cra. 33 #39-55</p>
+            </div>
+            <div class="footer-seals">
+              <img
+                src="https://ucompensar.edu.co/wp-content/uploads/2025/10/440986-2.webp"
+                alt="Sello certificación"
+              />
+              <img
+                src="https://ucompensar.edu.co/wp-content/uploads/2025/10/728684-2.webp"
+                alt="Sello certificación"
+              />
+              <img
+                src="https://ucompensar.edu.co/wp-content/uploads/2025/10/728688.webp"
+                alt="Sello certificación"
+              />
+              <img
+                src="https://ucompensar.edu.co/wp-content/uploads/2025/10/1075680.webp"
+                alt="Sello certificación"
+              />
+            </div>
+          </div>
+        </div>
+        <div class="footer-social">
+          <p>Síguenos en nuestras redes:</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"
+              ><i class="fab fa-facebook"></i
+            ></a>
+            <a href="#" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="LinkedIn"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-links">
+            <h4>Links importantes</h4>
+            <a href="#">Documentos de interés</a>
+            <a href="#">Radica tus PQRSF AQUÍ</a>
+            <a href="#">Régimen Tributario Especial</a>
+            <a href="#">Aviso de privacidad</a>
+            <a href="#" class="btn-orange">Trabaja con nosotros</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-copyright">
+        <p>
+          &copy; <span id="year"></span> Fundación Universitaria Compensar.
+          Todos los derechos reservados.
+        </p>
+      </div>
+    </footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>
